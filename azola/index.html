@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azola | أزولا</title><meta name="description" content="Azola — أناقة هادية… حضور واضح. Downtown Katameya — التجمع">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=El+Messiri:wght@600;700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Cairo,sans-serif;background:#f5f1e8;color:#14231c}
+header{position:sticky;top:0;z-index:20;background:#14231c;color:#f5f1e8;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:'El Messiri',serif;font-size:24px;color:#c9a24b;line-height:1}.logo small{display:block;font-family:Cairo;font-size:11px;color:#f5f1e8;opacity:.85}
+.badge{background:#c9a24b;color:#14231c;font-size:11px;font-weight:800;padding:4px 10px;border-radius:20px}
+.hero{background:radial-gradient(circle at 80% 10%,#c9a24b55,transparent 45%),linear-gradient(160deg,#14231c,#000000cc);color:#f5f1e8;text-align:center;padding:52px 20px 44px}
+.hero h1{font-family:'El Messiri',serif;font-size:42px;color:#c9a24b}.hero p{font-size:19px;font-weight:700;margin:8px 0}.hero .sub{opacity:.85;font-size:14px}
+.btn{position:relative;overflow:hidden;display:inline-block;background:#c9a24b;color:#14231c;border:none;border-radius:28px;padding:13px 30px;font-family:Cairo;font-weight:900;font-size:16px;cursor:pointer;text-decoration:none;margin-top:18px}
+.btn::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#ffffffaa,transparent);transform:skewX(-20deg);animation:shine 2.8s infinite}
+@keyframes shine{0%{left:-80%}45%,100%{left:130%}}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:16px;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:#fff;border:1px solid #c9a24b;color:#14231c;border-radius:20px;padding:8px 18px;font-weight:800;cursor:pointer;font-family:Cairo}
+.chip.active{background:#14231c;color:#c9a24b}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:4px 16px 24px;max-width:760px;margin:auto}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 20px #0001;transition:.25s}.card:active{transform:scale(.98)}
+.ph{height:130px;background:radial-gradient(circle at 30% 20%,#c9a24b88,transparent 55%),linear-gradient(150deg,#14231c,#c9a24b);display:flex;align-items:center;justify-content:center;color:#f5f1e8;font-family:'El Messiri',serif;font-size:34px}
+.card .in{padding:12px}.card h3{font-size:16px}.card p{font-size:13px;opacity:.75;min-height:36px}.price{font-weight:900;color:#14231c;margin:6px 0}
+.add{width:100%;background:#14231c;color:#c9a24b;border:none;border-radius:14px;padding:10px;font-family:Cairo;font-weight:900;cursor:pointer;position:relative;overflow:hidden}
+.add::after{content:'';position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,#ffffff66,transparent);transform:skewX(-20deg);animation:shine 3.4s infinite}
+.steps{max-width:760px;margin:auto;padding:6px 16px 26px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.step{background:#fff;border-radius:16px;padding:14px 6px;font-size:13px;font-weight:700}.step b{display:block;font-size:22px;color:#c9a24b}
+footer{background:#14231c;color:#f5f1e8;text-align:center;padding:26px 16px 96px}footer a{color:#c9a24b;font-weight:800}
+.bar{position:fixed;bottom:0;left:0;right:0;background:#14231c;padding:12px 16px;display:flex;gap:10px;z-index:30}
+.bar a,.bar button{flex:1;text-align:center;border-radius:24px;padding:13px;font-family:Cairo;font-weight:900;font-size:15px;cursor:pointer;text-decoration:none}
+.bar .main{background:#c9a24b;color:#14231c;border:none}.bar .alt{background:transparent;color:#f5f1e8;border:1px solid #c9a24b}
+.drawer{position:fixed;inset:0;background:#0009;display:none;z-index:40}.drawer.open{display:block}
+.sheet{position:absolute;bottom:0;left:0;right:0;background:#f5f1e8;border-radius:22px 22px 0 0;padding:20px;max-height:85vh;overflow:auto}
+.sheet h2{margin-bottom:10px}.sheet li{margin:8px 18px}textarea{width:100%;height:90px;border-radius:12px;padding:10px;font-family:Cairo;margin-top:10px}
+.note{font-size:12px;opacity:.7;text-align:center;padding:0 16px 14px}
+</style></head><body>
+<header><div class="logo">Azola<small>أزولا</small></div><span class="badge">نسخة تجريبية</span></header>
+<section class="hero"><h1>Azola</h1><p>أناقة هادية… حضور واضح</p><div class="sub">Downtown Katameya — التجمع</div><a class="btn" href="#shop">شوف الكولكشن</a></section>
+<nav class="cats"><button class="chip active" onclick="filterCat('الكل',this)">الكل</button><button class="chip" onclick="filterCat('ملابس',this)">ملابس</button><button class="chip" onclick="filterCat('إكسسوارات',this)">إكسسوارات</button><button class="chip" onclick="filterCat('جديد',this)">جديد</button></nav>
+<main class="grid" id="shop"><article class="card" data-cat="ملابس"><div class="ph">A</div><div class="in"><h3>قطعة أساسية شيك</h3><p>قصّة مريحة وخامة حلوة</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add('قطعة أساسية شيك')">ضيف للسلة</button></div></article><article class="card" data-cat="ملابس"><div class="ph">A</div><div class="in"><h3>إطلالة يومية</h3><p>بساطة تناسب كل يوم</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add('إطلالة يومية')">ضيف للسلة</button></div></article><article class="card" data-cat="ملابس"><div class="ph">A</div><div class="in"><h3>قطعة للمناسبات</h3><p>حضور أنيق من غير مبالغة</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add('قطعة للمناسبات')">ضيف للسلة</button></div></article><article class="card" data-cat="إكسسوارات"><div class="ph">A</div><div class="in"><h3>إكسسوارات مختارة</h3><p>تفاصيل تكمل الإطلالة</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add('إكسسوارات مختارة')">ضيف للسلة</button></div></article><article class="card" data-cat="إكسسوارات"><div class="ph">A</div><div class="in"><h3>شنط مختارة</h3><p>عملية وشكلها فخم</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add('شنط مختارة')">ضيف للسلة</button></div></article><article class="card" data-cat="جديد"><div class="ph">A</div><div class="in"><h3>وصل حديثًا</h3><p>أحدث قطع الكولكشن</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add('وصل حديثًا')">ضيف للسلة</button></div></article></main>
+<p class="note">الصور والأسعار النهائية بتتظبط من منتجات المحل الحقيقية قبل الإطلاق.</p>
+<section class="steps"><div class="step"><b>1</b>اختار القطعة</div><div class="step"><b>2</b>ضيفها للسلة</div><div class="step"><b>3</b>ابعت الطلب</div></section>
+<footer><div class="logo">Azola</div><p>Downtown Katameya — التجمع</p><p>للطلب: <a href="tel:01011003305">01011003305</a> · <a href="https://www.instagram.com/azolaconceptstore">إنستجرام</a></p></footer>
+<div class="bar"><button class="main" onclick="openCart()">السلة (<span id="count">0</span>)</button><a class="alt" href="https://www.instagram.com/azolaconceptstore">اطلب إنستجرام</a></div>
+<div class="drawer" id="drawer"><div class="sheet"><h2>طلبك</h2><ul id="list"></ul><textarea id="msg" readonly></textarea>
+<a class="btn" style="display:block;text-align:center" href="https://www.instagram.com/azolaconceptstore">اطلب إنستجرام</a>
+<button class="btn" style="display:block;width:100%;background:#14231c;color:#c9a24b" onclick="copyMsg()">انسخ الطلب</button>
+<button class="btn" style="display:block;width:100%;background:#fff" onclick="closeCart()">كمّل تسوق</button></div></div>
+<script>
+let cart=[];
+function filterCat(c,el){document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));el.classList.add('active');
+document.querySelectorAll('.card').forEach(x=>x.style.display=(c=='الكل'||x.dataset.cat==c)?'':'none')}
+function add(n){cart.push(n);document.getElementById('count').textContent=cart.length}
+function openCart(){let l=document.getElementById('list');l.innerHTML=cart.length?cart.map(x=>'<li>'+x+'</li>').join(''):'<li>السلة فاضية</li>';
+document.getElementById('msg').value='السلام عليكم، عايز أطلب من Azola:\n'+(cart.join('\n')||'—');
+document.getElementById('drawer').classList.add('open')}
+function closeCart(){document.getElementById('drawer').classList.remove('open')}
+function copyMsg(){let t=document.getElementById('msg');t.select();navigator.clipboard&&navigator.clipboard.writeText(t.value)}
+</script></body></html>
