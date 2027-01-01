@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>شاكو | العريش</title><meta name="description" content="شاكو — فراخ بروست بتتعمل قدامك في المطبخ المفتوح، وعروض كومبو بتتغير على طول. جنب حكاية، متفرع من شارع 26 يوليو، العريش">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:'Cairo',sans-serif;background:#fff4e0;color:#2b1408;line-height:1.7}
+header{position:sticky;top:0;z-index:20;background:#fff4e0;padding:12px 16px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:900;line-height:1.2}.logo b{color:#f77f00}.logo small{display:block;font-size:11px;opacity:.8}
+.badge{background:#f77f00;color:#fff;font-size:11px;font-weight:900;padding:4px 12px;border-radius:20px;white-space:nowrap}
+.hero{text-align:center;padding:52px 20px 40px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% -20%,#f77f0055,transparent 60%)}
+.hero .big{font-size:58px;background:#d62828;width:120px;height:150px;margin:auto;border-radius:70px 70px 24px 24px;display:flex;align-items:center;justify-content:center}
+.hero h1{font-size:40px;font-weight:900;line-height:1.35}.hero h1 b{color:#f77f00}
+.hero p{font-size:17px;font-weight:800;margin:8px auto;max-width:520px}.hero .sub{opacity:.85;font-size:14px;font-weight:600}
+.btn{position:relative;overflow:hidden;display:inline-block;background:#f77f00;color:#fff;border:none;border-radius:28px;padding:13px 30px;font-family:inherit;font-weight:900;font-size:16px;cursor:pointer;text-decoration:none;margin:16px 4px 0}
+.btn::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#ffffffaa,transparent);transform:skewX(-20deg);animation:shine 2.8s infinite}
+@keyframes shine{0%{left:-80%}45%,100%{left:130%}}
+.btn.ghost{background:transparent;border:2px solid #f77f00;color:#2b1408}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:16px;scrollbar-width:none;max-width:760px;margin:auto}.cats::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:#d62828;color:#fff;border:2px solid #d62828;border-radius:20px;padding:8px 18px;font-weight:900;cursor:pointer;font-family:inherit;opacity:.75}
+.chip.active{background:#f77f00;border-color:#f77f00;opacity:1}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:4px 16px 24px;max-width:760px;margin:auto}
+.card{background:#ffffff;border-radius:26px;overflow:hidden;transition:.25s;box-shadow:0 10px 24px #0002}.card:active{transform:scale(.98)}
+.ph{height:118px;display:flex;align-items:center;justify-content:center;font-size:56px;background:linear-gradient(160deg,#d62828,#f77f00)}
+.card .in{padding:12px}.card h3{font-size:16px}.card p{font-size:13px;opacity:.85;min-height:42px;font-weight:600}
+.price{font-weight:900;color:#f77f00;margin:6px 0;font-size:14px}
+.add{width:100%;background:#f77f00;color:#fff;border:none;border-radius:14px;padding:11px;font-family:inherit;font-weight:900;cursor:pointer;position:relative;overflow:hidden}
+.add::after{content:'';position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#ffffff88,transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+.qr{max-width:760px;margin:0 auto;padding:0 16px 20px}.qr .box{background:#d62828;color:#fff;border-radius:22px;padding:22px;text-align:center}
+.qr h2{font-size:22px}.qr p{font-weight:700;opacity:.95}
+.info{max-width:760px;margin:auto;padding:0 16px 100px}.info .box{background:#ffffff;border-radius:20px;padding:18px;line-height:2.1;font-weight:700}
+.info a{color:#f77f00;font-weight:900}
+.bar{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#d62828;color:#fff;padding:12px 16px;display:flex;gap:10px;align-items:center}
+.bar .tot{font-weight:900;flex:1}.bar button{background:#f77f00;color:#fff;border:none;border-radius:16px;padding:12px 22px;font-family:inherit;font-weight:900;cursor:pointer}
+.drawer{position:fixed;inset:0;z-index:40;background:#000a;display:none}.drawer.open{display:block}
+.sheet{position:absolute;bottom:0;left:0;right:0;max-height:88vh;overflow:auto;background:#fff4e0;color:#2b1408;border-radius:24px 24px 0 0;padding:20px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #8884;font-weight:800}
+.qty button{width:32px;height:32px;border-radius:10px;border:2px solid #f77f00;background:transparent;color:#2b1408;font-weight:900;cursor:pointer}
+input,textarea{width:100%;background:#fff;border:2px solid #8885;border-radius:14px;color:#222;padding:12px;font-family:inherit;margin:8px 0}
+.fly{position:fixed;z-index:99;width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:34px;background:#d62828;border:3px solid #f77f00;pointer-events:none}
+.bar.pop{animation:cartpop .45s ease}@keyframes cartpop{0%{transform:scale(1)}35%{transform:scale(1.04)}60%{transform:scale(.98)}100%{transform:scale(1)}}
+.burst{position:fixed;z-index:99;font-size:20px;pointer-events:none}
+.note{font-size:13px;opacity:.8;font-weight:600;text-align:center;padding:0 20px 18px}
+.grid{grid-template-columns:1fr 1fr}.card{border:3px solid #2b1408;border-radius:18px;box-shadow:6px 6px 0 #2b1408}.hero h1{font-size:44px}.ph{height:100px}</style></head><body>
+<header><div class="logo">CHACO<small>شاكو — العريش 🍗</small></div><span class="badge">نسخة تجريبية</span></header>
+<section class="hero"><div class="big">🍗</div><h1>القرمشة اللي على أصولها</h1>
+<p>فراخ بروست بتتعمل قدامك في المطبخ المفتوح، وعروض كومبو بتتغير على طول</p><p class="sub">📍 جنب حكاية، متفرع من شارع 26 يوليو، العريش</p>
+<a class="btn" href="#menu">شوف المنيو واطلب</a><a class="btn ghost" href="tel:01287527344">اتصل بينا</a></section>
+<nav class="cats" id="cats"></nav>
+<main class="grid" id="menu"></main>
+<p class="note">دي نسخة تجريبية للمعاينة — الصور والأسعار النهائية من منيو المكان الحقيقي، والأسعار الحالية عند الطلب.</p>
+<section class="qr"><div class="box"><h2>📱 منيو الباركود على الترابيزة</h2><p>الزبون يمسح الباركود بكاميرا الموبايل، يفتح المنيو ده على طول ويطلب واتساب. الأسعار تتعدل أي وقت من غير طباعة منيو جديد، والباركود ثابت مبيتغيرش.</p><p>عرض «الليل واخره» وعروض شاكو الأسبوعية في مكان واحد بدل صور متفرقة</p></div></section>
+<section class="info"><div class="box">📍 جنب حكاية، متفرع من شارع 26 يوليو، العريش<br>📞 للطلب: <a href="tel:01287527344">01287527344</a><br>📸 إنستجرام: <a href="https://www.instagram.com/chacochickeneg/">@chacochickeneg</a><br></div></section>
+<div class="bar"><div class="tot" id="tot">السلة فاضية</div><button onclick="openCart()">اطلب واتساب 🛵</button></div>
+<div class="drawer" id="drawer"><div class="sheet"><h2>طلبك من شاكو 🍗</h2><div id="rows"></div>
+<input id="name" placeholder="اسمك"><input id="phone" placeholder="رقم موبايلك" inputmode="tel"><textarea id="addr" rows="2" placeholder="العنوان / ملحوظة"></textarea>
+<button class="btn" style="width:100%" onclick="send()">ابعت الطلب</button>
+<button class="btn ghost" style="width:100%" onclick="copyOrder()">انسخ الطلب</button>
+<button class="btn ghost" style="width:100%" onclick="document.getElementById('drawer').classList.remove('open')">اقفل</button>
+</div></div>
+<script>
+const WA='201287527344',SHOP="شاكو",IGURL='https://www.instagram.com/chacochickeneg/';
+const items=[{"id": 1, "cat": "عروض", "name": "عرض الليل واخره", "desc": "٥ قطع دجاج مقرمش أو ٢ سندويتش كلاسيك — اسأل عن عرض النهاردة", "emoji": "🌙"}, {"id": 2, "cat": "دجاج مقرمش", "name": "فراخ بروست مقرمشة", "desc": "بتتقلي قدامك Live في المطبخ المفتوح", "emoji": "🍗"}, {"id": 3, "cat": "سندويتشات", "name": "سندويتش كلاسيك", "desc": "سندويتش دجاج مقرمش بصوص شاكو", "emoji": "🥪"}, {"id": 4, "cat": "عروض", "name": "عرض الفطاير", "desc": "فطير سوري لمحبي الفطير اللي ميتشبعش منه", "emoji": "🥟"}, {"id": 5, "cat": "عروض", "name": "عرض أهل السوق", "desc": "للمدمنين على القرمشة اللي على أصولها", "emoji": "🛒"}, {"id": 6, "cat": "عروض", "name": "عرض روكت", "desc": "للعزومات واللمة الحلوة", "emoji": "🚀"}];
+let cat='الكل',cart={};
+const cats=['الكل',...new Set(items.map(i=>i.cat))];
+function renderCats(){document.getElementById('cats').innerHTML=cats.map(c=>`<button class="chip ${c===cat?'active':''}" onclick="cat='${c}';renderCats();render()">${c}</button>`).join('')}
+function render(){document.getElementById('menu').innerHTML=items.filter(i=>cat==='الكل'||i.cat===cat).map(i=>`<article class="card"><div class="ph">${i.emoji}</div><div class="in"><h3>${i.name}</h3><p>${i.desc}</p><div class="price">السعر عند الطلب</div><button class="add" onclick="add(event,${i.id})">ضيف للطلب +</button></div></article>`).join('')}
+function add(e,id){cart[id]=(cart[id]||0)+1;bar();const btn=e.currentTarget,ph=btn.closest('.card').querySelector('.ph'),item=items.find(x=>x.id===id);const old=btn.textContent;btn.textContent='اتضاف ✓';setTimeout(()=>btn.textContent=old,900);
+const r=ph.getBoundingClientRect(),barEl=document.querySelector('.bar'),br=barEl.getBoundingClientRect();
+const fly=document.createElement('div');fly.className='fly';fly.textContent=item.emoji;fly.style.left=(r.left+r.width/2-32)+'px';fly.style.top=(r.top+r.height/2-32)+'px';document.body.appendChild(fly);
+const dx=(br.left+br.width/2)-(r.left+r.width/2),dy=(br.top+br.height/2)-(r.top+r.height/2);
+fly.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${dx*0.5}px,${dy*0.55-90}px) scale(1.15) rotate(-14deg)`,opacity:1,offset:.55},{transform:`translate(${dx}px,${dy}px) scale(.25) rotate(20deg)`,opacity:.85}],{duration:750,easing:'cubic-bezier(.3,.7,.3,1)'}).onfinish=()=>{fly.remove();barEl.classList.remove('pop');void barEl.offsetWidth;barEl.classList.add('pop');
+for(let k=0;k<6;k++){const b=document.createElement('div');b.className='burst';b.textContent='✨';b.style.left=(br.left+br.width/2)+'px';b.style.top=(br.top-6)+'px';document.body.appendChild(b);const a=(k/6)*Math.PI-Math.PI;b.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*70}px,${Math.sin(a)*55-30}px) scale(.4)`,opacity:0}],{duration:600,easing:'ease-out'}).onfinish=()=>b.remove()}}}
+function bar(){const n=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById('tot').textContent=n?`في السلة: ${n} صنف`:'السلة فاضية'}
+function openCart(){const ids=Object.keys(cart);document.getElementById('rows').innerHTML=ids.length?ids.map(id=>{const i=items.find(x=>x.id==id);return `<div class="row"><span>${i.name}</span><span class="qty"><button onclick="chg(${id},-1)">−</button> ${cart[id]} <button onclick="chg(${id},1)">+</button></span></div>`}).join(''):'<p>السلة فاضية، ضيف صنف الأول</p>';document.getElementById('drawer').classList.add('open')}
+function chg(id,d){cart[id]+=d;if(cart[id]<=0)delete cart[id];bar();openCart()}
+function orderText(){const lines=Object.keys(cart).map(id=>{const i=items.find(x=>x.id==id);return `• ${i.name} × ${cart[id]}`});return `طلب جديد من موقع ${SHOP}\n${lines.join('\n')}\nالاسم: ${document.getElementById('name').value}\nالموبايل: ${document.getElementById('phone').value}\nالعنوان: ${document.getElementById('addr').value}`}
+function send(){if(!Object.keys(cart).length)return alert('ضيف صنف الأول');if(WA){window.open(`https://wa.me/${WA}?text=${encodeURIComponent(orderText())}`,'_blank')}else{copyOrder();window.open(IGURL,'_blank')}}
+async function copyOrder(){try{await navigator.clipboard.writeText(orderText());alert('اتنسخ الطلب ✅')}catch(e){prompt('انسخ الطلب من هنا:',orderText())}}
+renderCats();render();bar();
+</script></body></html>
